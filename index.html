@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>LinkedIn Clone</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Bootstrap CDN (butonlar için) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar bg-white shadow-sm">
+    <div class="container-fluid d-flex align-items-center">
+      <img src="LinkedIn_logo_initials.png" alt="LinkedIn" width="36" class="me-2">
+      <input type="text" class="form-control w-25 me-3" placeholder="Search...">
+      <a class="navbar-brand fw-bold text-primary" href="#">LinkedIn</a>
+      <div class="d-flex align-items-center ms-auto gap-3">
+        <a href="#" class="text-secondary" title="Home">
+          <svg width="24" height="24" fill="currentColor"><path d="M4 10V20h5v-6h6v6h5V10L12 3z"/></svg>
+        </a>
+        <a href="#" class="text-secondary" title="My Network">
+          <svg width="24" height="24" fill="currentColor"><circle cx="7" cy="7" r="3"/><circle cx="17" cy="7" r="3"/><rect x="2" y="14" width="20" height="6" rx="3"/></svg>
+        </a>
+        <a href="#" class="text-secondary" title="Jobs">
+          <svg width="24" height="24" fill="currentColor"><rect x="4" y="7" width="16" height="13" rx="2"/><rect x="9" y="3" width="6" height="4" rx="1"/></svg>
+        </a>
+        <a href="#" class="text-secondary" title="Messaging">
+          <svg width="24" height="24" fill="currentColor"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3,5 12,13 21,5" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        </a>
+        <a href="#" class="text-secondary" title="Notifications">
+          <svg width="24" height="24" fill="currentColor"><path d="M12 22a2 2 0 0 0 2-2H10a2 2 0 0 0 2 2zm6-6V11c0-3.07-1.63-5.64-4.5-6.32V4a1.5 1.5 0 0 0-3 0v.68C7.63 5.36 6 7.92 6 11v5l-1.29 1.29A1 1 0 0 0 6 19h12a1 1 0 0 0 .71-1.71L18 16z"/></svg>
+        </a>
+        <img src="me.JPG" width="32" height="32" class="rounded-circle ms-2" alt="Profil">
+      </div>
+    </div>
+  </nav>
+
+  <!-- Ana içerik -->
+  <div class="main-content">
+    <div class="container">
+      <!-- Sol Panel -->
+      <aside class="left-panel">
+        <div class="profile-card bg-white p-0 mb-3 rounded">
+          <div style="height:60px; background:#70B5F9; border-radius:0.75rem 0.75rem 0 0;"></div>
+          <a href="https://www.linkedin.com/in/helloworld-imsenayarar" target="_blank">
+            <img src="me.JPG" alt="Profil Fotoğrafı" class="profile-photo" style="margin-top:-48px;">
+          </a>
+          <div class="p-3 text-center">
+            <a href="https://www.linkedin.com/in/helloworld-imsenayarar" target="_blank" class="text-decoration-none text-dark hover-bg">
+              <h3 class="mb-0">Sena Yarar</h3>
+            </a>
+            <p class="text-muted mb-1">Mathematician</p>
+            <a href="https://www.linkedin.com/in/helloworld-imsenayarar" target="_blank" class="btn btn-primary btn-sm mb-2">See the profile</a>
+            <hr>
+            <div class="d-flex justify-content-between text-muted small">
+              <span>Connections</span>
+              <span>1259</span>
+            </div>
+            <div class="d-flex justify-content-between text-muted small">
+              <span>Profile Views</span>
+              <span>264</span>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white p-3 rounded mb-3">
+          <a href="#" class="d-block text-decoration-none text-primary mb-2">Groups</a>
+          <a href="#" class="d-block text-decoration-none text-primary mb-2">Events</a>
+          <a href="#" class="d-block text-decoration-none text-primary">Followed Hashtags</a>
+        </div>
+      </aside>
+
+      <!-- Orta Panel -->
+      <main class="center-panel">
+        <div class="start-post mb-3 p-3 bg-white rounded">
+          <div class="d-flex align-items-center mb-2">
+            <img src="me.JPG" width="48" height="48" class="rounded-circle me-2" alt="Profil">
+            <input type="text" class="form-control post-placeholder" placeholder="Start a post...">
+          </div>
+          <div class="mt-2 d-flex justify-content-between">
+            <button class="btn btn-light btn-photo d-flex align-items-center">
+              <svg width="20" height="20"><circle cx="10" cy="10" r="8"/></svg>
+              <span class="ms-1">Picture</span>
+            </button>
+            <button class="btn btn-video d-flex align-items-center">
+              <svg width="20" height="20"><rect x="4" y="4" width="12" height="12"/></svg>
+              <span class="ms-1">Video</span>
+            </button>
+            <button class="btn btn-event d-flex align-items-center">
+              <svg width="20" height="20"><polygon points="5,5 15,10 5,15"/></svg>
+              <span class="ms-1">Event</span>
+            </button>
+            <button class="btn btn-write d-flex align-items-center">
+              <svg width="20" height="20"><rect x="6" y="6" width="8" height="8"/></svg>
+              <span class="ms-1">Text</span>
+            </button>
+          </div>
+        </div>
+        <div class="post bg-white rounded p-3 mb-3">
+          <div class="d-flex align-items-center mb-2">
+            <a href="https://www.linkedin.com/in/helloworld-imsenayarar" target="_blank">
+              <img src="me.JPG" width="48" height="48" class="rounded-circle me-2" alt="Profile Photo">
+            </a>
+            <div>
+              <a href="https://www.linkedin.com/in/helloworld-imsenayarar" target="_blank" class="fw-bold text-decoration-none text-dark">Sena Yarar</a><br>
+              <span class="text-muted" style="font-size:0.9em;">Mathematician • 2 hours ago</span>
+            </div>
+          </div>
+          <p>Hi! I did LinkedIn clone on VSCode.</p>
+          <div class="d-flex justify-content-between mt-2">
+            <button class="btn btn-light d-flex align-items-center reaction-btn">
+              <span class="emoji" style="color:#378fe9;">👍</span>
+              <span class="ms-1">Like</span>
+            </button>
+            <button class="btn btn-light d-flex align-items-center reaction-btn">
+              <span class="emoji" style="color:#f7b928;">👏</span>
+              <span class="ms-1">Congrats</span>
+            </button>
+            <button class="btn btn-light d-flex align-items-center reaction-btn">
+              <span class="emoji" style="color:#e95950;">❤️</span>
+              <span class="ms-1">Love</span>
+            </button>
+            <button class="btn btn-light d-flex align-items-center reaction-btn">
+              <svg width="20" height="20" fill="#666"><circle cx="10" cy="10" r="8"/></svg>
+              <span class="ms-1">Comment</span>
+            </button>
+            <button class="btn btn-light d-flex align-items-center reaction-btn">
+              <svg width="20" height="20" fill="#666"><rect x="4" y="8" width="12" height="4"/></svg>
+              <span class="ms-1">Share</span>
+            </button>
+          </div>
+        </div>
+      </main>
+      <aside class="right-panel">
+        <div class="sticky-section bg-white p-3 rounded mb-3">
+          <h5>New</h5>
+          <ul class="mb-2">
+            <li>New Job Postings</li>
+            <li>New Courses</li>
+          </ul>
+          <a href="#" class="text-primary small">All..</a>
+        </div>
+        <div class="top-courses bg-white p-3 rounded mb-3">
+          <h5>Most Watched Trainings Today</h5>
+          <div class="logo-row mb-2">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" width="24" alt="Logo">
+            <span>HTML Training</span>
+          </div>
+          <div class="logo-row">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" width="24" alt="Logo">
+            <span>CSS Training</span>
+          </div>
+        </div>
+        <div class="bg-white p-3 rounded mb-3">
+          <h5 class="mb-2">LinkedIn Learning</h5>
+          <div class="logo-row mb-2">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732212.png" width="24" alt="Logo">
+            <span>HTML for Beginners</span>
+          </div>
+          <div class="logo-row">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" width="24" alt="Logo">
+            <span>CSS Advanced</span>
+          </div>
+        </div>
+        <div class="right-panel-sticky bg-white p-3 rounded">
+          <div class="link-row">
+            <a href="#">About</a>
+            <a href="#">Help</a>
+            <a href="#">Privacy</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- Mesajlaşma Kutusu -->
+  <div class="messaging-box p-3">
+    <strong>Messages</strong>
+    <p>No messages yet.</p>
+  </div>
+</body>
+</html>
